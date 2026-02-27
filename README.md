@@ -1,0 +1,2 @@
+# FinUp
+App finance
